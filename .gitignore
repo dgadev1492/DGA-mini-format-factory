@@ -1,0 +1,6 @@
+node_modules/
+.env
+storage/uploads/*
+storage/converted/*
+!storage/uploads/.gitkeep
+!storage/converted/.gitkeep

@@ -1,0 +1,8 @@
+{
+  "appId": "com.dga.miniformatfactory",
+  "appName": "DGA Mini Format Factory",
+  "webDir": "www",
+  "server": {
+  	"clearText":true
+  	}
+}

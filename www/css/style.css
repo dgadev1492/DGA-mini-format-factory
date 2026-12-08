@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #101827;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 20px;
+    background: #182438;
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: #2563eb;
+    border-radius: 14px;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #93c5fd;
+}
+
+header h1 {
+    font-size: 18px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+main {
+    width: min(100% - 30px, 550px);
+    margin: 30px auto;
+}
+
+.card {
+    background: #1b293d;
+    padding: 22px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    border: 1px solid #2c3b52;
+}
+
+.card h2 {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.upload-zone {
+    min-height: 150px;
+    border: 2px dashed #3b82f6;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    background: #172c49;
+}
+
+.upload-icon {
+    font-size: 35px;
+    color: #60a5fa;
+}
+
+.upload-zone small,
+#fileName {
+    color: #94a3b8;
+}
+
+#fileName {
+    margin-top: 14px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #3b4c64;
+    border-radius: 10px;
+    background: #101827;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+button,
+#downloadBtn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.progress-track {
+    height: 12px;
+    background: #0f172a;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: #3b82f6;
+    transition: width 0.3s ease;
+}
+
+#progressText,
+#status {
+    margin-top: 13px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+#downloadBtn {
+    margin-top: 20px;
+    background: #059669;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 12px;
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DGA Mini Format Factory</string>
+    <string name="title_activity_main">DGA Mini Format Factory</string>
+    <string name="package_name">com.dga.miniformatfactory</string>
+    <string name="custom_url_scheme">com.dga.miniformatfactory</string>
+</resources>

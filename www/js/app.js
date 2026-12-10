@@ -141,3 +141,6 @@ convertBtn.addEventListener('click', async () => {
         convertBtn.disabled = false;
     }
 });
+
+
+document.querySelector("footer span.DT").innerText = new Date().getFullYear();
